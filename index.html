@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Accessible portfolio: About and Projects. Semantic HTML and responsive CSS.">
+  <title>Fernandez, Joas Miel S. – Portfolio</title>
+  <link rel="preload" href="css/styles.css" as="style">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header" role="banner">
+    <div class="container site-header__inner">
+      <h1 class="site-header__title">Joas Miel S. Fernandez | 41-ITE-04</h1>
+      <nav class="primary-nav" aria-label="Primary">
+        <ul class="primary-nav__list">
+          <li class="primary-nav__item"><a class="primary-nav__link" href="#about">About</a></li>
+          <li class="primary-nav__item"><a class="primary-nav__link" href="#projects">Projects</a></li>
+          <li class="primary-nav__item"><a class="primary-nav__link" href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="site-main" tabindex="-1">
+    <section id="about" class="section section--about" aria-labelledby="about-heading">
+      <div class="container">
+        <h2 id="about-heading" class="section__title">About Me</h2>
+        <div class="about">
+          <img class="about__image" src="assets/pfp.jpg" width="96" height="96" loading="lazy" alt="Headshot of Joas Miel S. Fernandez">
+          <p class="about__text">Hello! I’m <strong>Joas Miel S. Fernandez</strong>, an aspiring House Husband, I want to have a work-from-home job! I'am currently 21 years old. <br> BSIT (41-ITE-04) 4th year student. Currently working on my Capstone thesis project, as a back-end developer. Nice to meet you!</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section section--projects" aria-labelledby="projects-heading">
+      <div class="container">
+        <h2 id="projects-heading" class="section__title">Projects</h2>
+        <div class="projects">
+          <article class="card" aria-labelledby="p1-title">
+            <h3 id="p1-title" class="card__title">Project One</h3>
+            <p class="card__body">A simple web hotel booking system, that can book a reservation, it had a calendar design that shows the availabilty if it's available or not. (It was deployed on Railway, but it expired.)
+            </p>
+            <p class="card__actions">
+              <a class="button" href="https://github.com/JoasuMieru/joas-booking-system.git" aria-label="View Project One" target="_blank" rel="noopener">View</a>
+            </p>
+          </article>
+
+          <article class="card" aria-labelledby="p2-title">
+            <h3 id="p2-title" class="card__title">Project Two</h3>
+            <p class="card__body">A surprise web that has clickable gift that redirects you to the gift's page. It was a gift to my special someone. </p>
+            <p class="card__actions">
+              <a class="button" href="https://joasumieru.github.io/Gift.github.io/Gift.html" aria-label="View Project Two" target="_blank" rel="noopener">View</a>
+            </p>
+          </article>
+
+          <article class="card" aria-labelledby="p3-title">
+            <h3 id="p3-title" class="card__title">Project Three</h3>
+            <p class="card__body">Currently working on Capstone thesis project, as a back-end developer. It's an Instructor Attendance Monitoring App, with Facial Recognition.</p>
+            <p class="card__actions">
+              <a class="button" href="#" aria-label="View Project Three">View</a>
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact" class="site-footer">
+    <div class="container site-footer__inner">
+      <p>© 2025 · <a href="mailto:fernandezjs.954.stud@cdd.edu.ph">fernandezjs.954.stud@cdd.edu.ph</a></p>
+    </div>
+  </footer>
+</body>
+</html>
+
